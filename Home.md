@@ -1,3 +1,4 @@
 Welcome to the the-startup-fdnd-partners wiki!
 
-![](file:///Users/emonasantiago/Downloads/MicrosoftTeams-image.png)
+## Debriefing
+[Debriefing](https://github.com/EmonaSantiago/the-startup-fdnd-partners/wiki/Debriefing)
