@@ -14,7 +14,7 @@ Het ontwerpfase ging sneller dan gedacht. Zo hielden we de aantekeningen, inform
 De FDND had al een living styleguide die we moesten volgen. 
 [Styleguide](https://styleguide.fdnd.nl/)
 
-## Desktop 
+## Designs
 <img width="338" alt="Schermafbeelding 2022-01-19 om 11 23 14" src="https://user-images.githubusercontent.com/90447045/150111859-78cfba5a-a340-4d46-ae5e-7f22552e0c3a.png">
 <img width="338" alt="schets Desktop" scr="file:///Users/emonasantiago/Downloads/MicrosoftTeams-image%20(1).png">
 
