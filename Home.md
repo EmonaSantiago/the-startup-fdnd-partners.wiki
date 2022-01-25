@@ -10,8 +10,8 @@ Welcome to the the-startup-fdnd-partners wiki!
 * 🎁[Presentatie](https://github.com/EmonaSantiago/the-startup-fdnd-partners/wiki/Presentatie)
 
 ### Navigeer door deze Repository heen.
-*💻[Code](https://github.com/EmonaSantiago/the-startup-fdnd-partners)
-*❌[Issues](https://github.com/EmonaSantiago/the-startup-fdnd-partners/issues)
-*🧾[Github Projects](https://github.com/EmonaSantiago?tab=repositories)
+* 💻[Code](https://github.com/EmonaSantiago/the-startup-fdnd-partners)
+* ❌[Issues](https://github.com/EmonaSantiago/the-startup-fdnd-partners/issues)
+* 🧾[Github Projects](https://github.com/EmonaSantiago?tab=repositories)
 
 
